@@ -1,0 +1,11 @@
+[package]
+name = "rust-slint-macros"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+slint = "1.14.1"
+macros = { path = "./macros" }
+
+[build-dependencies]
+slint-build = "1.14.1"
